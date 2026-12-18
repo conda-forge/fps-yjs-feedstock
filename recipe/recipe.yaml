@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.4"
+  version: "0.14.5"
 
 package:
   name: fps-yjs
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-yjs/fps_yjs-${{ version }}.tar.gz
-    sha256: b038eeafaa620f118e545155f45b701eea475a5079b985f2ec58da171069fa78
+    sha256: 91c292f44e9d54d481161a2b28f665e699bbd4c6d014f1abbc5aa87b88e1d741
 
 build:
   noarch: python
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - fastapi-core
     - fps
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - jupyverse-file-id >=0.1.0,<0.2.0
     - jupyverse-yjs >=0.1.1,<0.2.0
